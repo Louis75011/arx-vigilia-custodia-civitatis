@@ -55,4 +55,8 @@ await page.evaluate(() => { const A = __vigilia; A.startMission(0, { seed: 9 });
 await page.waitForFunction(() => __vigilia.state.mode === 'synth', null, { timeout: 15000 }).catch(() => {});
 await shot('7-synthese');
 await page.click('[data-tab="conf"]'); await shot('8-confiance');
+await page.evaluate(() => { const A = __vigilia; A.startMission(1, { seed: 31 }); });
+await frames(60);
+await page.keyboard.press("Escape"); await page.waitForTimeout(500);
+await shot("9-pause");
 await browser.close(); server.close();
