@@ -1,0 +1,16 @@
+{
+  "name": "Arx Vigilia : Custodia Civitatis",
+  "short_name": "Arx Vigilia",
+  "description": "Simili de Police Stories : tactique en vue de dessus, sommations, soins et confiance des corps intermédiaires.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#070d1e",
+  "theme_color": "#070d1e",
+  "lang": "fr",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

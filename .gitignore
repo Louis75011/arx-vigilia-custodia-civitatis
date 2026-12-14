@@ -1,0 +1,5 @@
+.essai/
+node_modules/
+.claude/
+**/.claude/
+outils/_captures/
